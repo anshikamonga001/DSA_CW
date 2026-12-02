@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0685-redundant-connection-ii](https://github.com/anshikamonga001/DSA_CW/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/anshikamonga001/DSA_CW/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anshikamonga001/DSA_CW/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0994-rotting-oranges](https://github.com/anshikamonga001/DSA_CW/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshikamonga001/DSA_CW/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/anshikamonga001/DSA_CW/tree/master/0994-rotting-oranges) |
 | [1514-path-with-maximum-probability](https://github.com/anshikamonga001/DSA_CW/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/anshikamonga001/DSA_CW/tree/master/1584-min-cost-to-connect-all-points) |
 ## Union-Find
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshikamonga001/DSA_CW/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/anshikamonga001/DSA_CW/tree/master/0994-rotting-oranges) |
 ## Topological Sort
 |  |
 | ------- |
