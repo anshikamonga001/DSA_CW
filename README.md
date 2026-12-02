@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anshikamonga001/DSA_CW/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/anshikamonga001/DSA_CW/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/anshikamonga001/DSA_CW/tree/master/0210-course-schedule-ii) |
+| [0542-01-matrix](https://github.com/anshikamonga001/DSA_CW/tree/master/0542-01-matrix) |
 | [0684-redundant-connection](https://github.com/anshikamonga001/DSA_CW/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/anshikamonga001/DSA_CW/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/anshikamonga001/DSA_CW/tree/master/0743-network-delay-time) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshikamonga001/DSA_CW/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/anshikamonga001/DSA_CW/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/anshikamonga001/DSA_CW/tree/master/0994-rotting-oranges) |
 | [1514-path-with-maximum-probability](https://github.com/anshikamonga001/DSA_CW/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/anshikamonga001/DSA_CW/tree/master/1584-min-cost-to-connect-all-points) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshikamonga001/DSA_CW/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/anshikamonga001/DSA_CW/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/anshikamonga001/DSA_CW/tree/master/0994-rotting-oranges) |
 ## Topological Sort
 |  |
@@ -84,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/anshikamonga001/DSA_CW/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anshikamonga001/DSA_CW/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Heap (Priority Queue)
 |  |
